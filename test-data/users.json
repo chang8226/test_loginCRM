@@ -1,0 +1,39 @@
+{
+  "validUsers": [
+    {
+      "description": "Admin account with full system access",
+      "email": "admin@example.com",
+      "password": "123456",
+      "role": "admin"
+    }
+  ],
+  "invalidCredentials": [
+    {
+      "description": "Wrong password for existing account",
+      "email": "admin@example.com",
+      "password": "wrong_password_999"
+    },
+    {
+      "description": "Non-existent email address",
+      "email": "no_such_user_xyz@example.com",
+      "password": "123456"
+    }
+  ],
+  "emptyFieldCases": [
+    {
+      "description": "Email empty, password filled",
+      "email": "",
+      "password": "123456"
+    },
+    {
+      "description": "Email filled, password empty",
+      "email": "admin@example.com",
+      "password": ""
+    },
+    {
+      "description": "Both fields empty",
+      "email": "",
+      "password": ""
+    }
+  ]
+}
